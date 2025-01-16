@@ -37,12 +37,13 @@ Welcome to the Linux Class Wiki! This is a page that I use to share additional c
 * [Lesson 05](https://github.com/chad-p/wiki-thrivedx-iis/wiki/Lesson-05)
 * [Lesson 06](https://github.com/chad-p/wiki-thrivedx-iis/wiki/Lesson-06)
 
-## Cloud Kahoots
+## Cloud Kahoots/Learning
 * [01](https://create.kahoot.it/share/cloud-concepts-basics-practice/8832f022-1c66-4550-ad87-7c161b0ac3e4)
 * [02](https://create.kahoot.it/share/cld-01/3f28ce61-1dc3-4152-bb16-8254ad2592d9)
 * [03](https://create.kahoot.it/share/cld-02/1571f3e4-f706-44c7-a31b-17d55d40e084)
 * [04](https://create.kahoot.it/share/cloud-review/2e032aab-8b12-46e4-8fce-c015e2f979c8)
 * [Cloud Security](https://create.kahoot.it/share/cloud-security-hard/f405db10-d4cf-4de7-af00-1be5ee549ac0)
+* [Jeopardy](https://jeopardylabs.com/play/linux-lpi-essentials)
 
 
 # Python
