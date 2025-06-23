@@ -13,6 +13,7 @@ Welcome to the Linux Class Wiki! This is a page that I use to share additional c
 * Mind Map of Linux Commands - https://xmind.app/m/WwtB/
 * SadServers - https://sadservers.com/
 * GitHub - veltman/clmystery: A command-line murder mystery - https://github.com/veltman/clmystery/tree/master
+* Explain Your Shell Commands: https://explainshell.com/
 
 ## Lesson Pages
 * [Lesson 01](https://github.com/chad-p/wiki-thrivedx-iis/wiki/Lesson-01)
